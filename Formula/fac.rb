@@ -6,13 +6,13 @@ class Fac < Formula
   depends_on :macos
 
   on_arm do
-    url "https://github.com/itaikeren/fac/releases/download/v0.1.0/fac-0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "17edd2885d900a2095ddb8c860fbc56fef7bd8391bdef1af073db50997e401b1"
+    url "https://github.com/itaikeren/fac/releases/download/v0.1.1/fac-0.1.1-aarch64-apple-darwin.tar.gz"
+    sha256 "6f62b9b52249c6b57d460a7a694528184009a92e12753a78bd873f6896be5fd9"
   end
 
   on_intel do
-    url "https://github.com/itaikeren/fac/releases/download/v0.1.0/fac-0.1.0-x86_64-apple-darwin.tar.gz"
-    sha256 "5f180ee679d4e6541686d6898f99d39571a6b6d1c0a5abca6b23d98c65d6f4cf"
+    url "https://github.com/itaikeren/fac/releases/download/v0.1.1/fac-0.1.1-x86_64-apple-darwin.tar.gz"
+    sha256 "3f0414f93432d77565bac9532053eaec6c99bd5028d119cef9b89b9b542403e4"
   end
 
   def install
